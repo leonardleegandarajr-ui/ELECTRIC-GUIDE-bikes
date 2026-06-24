@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E‑Bike & E‑Scooter Repair Manual</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+nav {
+    background: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    padding: 10px;
+    display: inline-block;
+    text-decoration: none;
+}
+nav a:hover {
+    background: #555;
+}
+section {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+h2 {
+    color: #222;
+}
+.codebox {
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>E‑Bike & E‑Scooter Repair Manual</h1>
+    <p>Diagnostics • Electrical Repair • Customization • Hub Motor Rebuilds</p>
+</header>
+
+<nav>
+    <a href="#safety">Safety</a>
+    <a href="#anatomy">System Anatomy</a>
+    <a href="#multimeter">Multimeter Testing</a>
+    <a href="#diagnostics">Diagnostics</a>
+    <a href="#hubmotor">Hub Motor Repair</a>
+    <a href="#aftermarket">Aftermarket Compatibility</a>
+</nav>
+
+<section id="safety">
+<h2>Safety Procedures</h2>
+<p>Always disconnect the battery before working on any electrical component. Lithium cells can enter thermal runaway if punctured or shorted.</p>
+<ul>
+<li>Wear insulated gloves</li>
+<li>Use eye protection</li>
+<li>Never work on a swollen battery</li>
+<li>Check for water damage before powering the system</li>
+</ul>
+</section>
+
+<section id="anatomy">
+<h2>E‑Bike & E‑Scooter Electrical Anatomy</h2>
+<p>All systems follow the same electrical flow:</p>
+<div class="codebox">
+Battery → BMS → Controller → Motor → Sensors → Display/Throttle
+</div>
+<p>Common components include:</p>
+<ul>
+<li>Battery Pack (36V/48V/52V)</li>
+<li>Brushless Hub Motor</li>
+<li>Controller (KT, Lishui, Sabvoton)</li>
+<li>Hall Sensors</li>
+<li>Throttle / PAS Sensor</li>
+<li>Brake Cutoff Switches</li>
+</ul>
+</section>
+
+<section id="multimeter">
+<h2>Multimeter Testing</h2>
+<p>Set your multimeter to DC voltage for battery and controller tests.</p>
+
+<h3>Hall Sensor Test</h3>
+<div class="codebox">
+Red → +5V  
+Black → Ground  
+Yellow/Green/Blue → Signal (should toggle 0–5V when wheel spins)
+</div>
+
+<h3>Throttle Test</h3>
+<div class="codebox">
+Red → +5V  
+Black → Ground  
+Green → Signal (0.8V idle → 4.2V full throttle)
+</div>
+</section>
+
+<section id="diagnostics">
+<h2>Fast Diagnostics</h2>
+<p>Use this quick reference to diagnose issues in minutes:</p>
+<ul>
+<li><b>No power:</b> Check battery output, BMS, main fuse</li>
+<li><b>Motor jerking:</b> Hall sensor failure or phase wire short</li>
+<li><b>No throttle response:</b> Broken signal wire or bad 5V line</li>
+<li><b>Controller overheating:</b> Shorted MOSFETs</li>
+</ul>
+</section>
+
+<section id="hubmotor">
+<h2>Hub Motor Internal Repair</h2>
+<p>Steps for full disassembly:</p>
+<ol>
+<li>Remove wheel and axle nuts</li>
+<li>Open side cover using rubber mallet</li>
+<li>Inspect stator windings for burn marks</li>
+<li>Test hall sensors individually</li>
+<li>Replace bearings if grinding</li>
+<li>Reassemble with waterproof sealant</li>
+</ol>
+</section>
+
+<section id="aftermarket">
+<h2>Aftermarket Compatibility</h2>
+<p>General rules:</p>
+<ul>
+<li>36V systems work with 36V controllers</li>
+<li>48V systems work with 48V/52V controllers</li>
+<li>Hall sensor motors work with sensored controllers</li>
+<li>Sensorless controllers work with any BLDC motor</li>
+</ul>
+</section>
+
+</body>
+</html>
+
+On Wed, Jun 24, 2026 at 1:07 PM LEONARD GANDARA JR <anthonyronaldgandara@gmail.com> wrote:
+my-manual/
+├── index.html          ← export from the app above (copy HTML source)
+├── manifest.json       ← the file downloaded above
+├── sw.js               ← paste the code above, save as sw.js
+└── icons/
+    ├── icon-72x72.png
+    ├── icon-96x96.png
+    ├── icon-128x128.png
+    ├── icon-144x144.png
+    ├── icon-152x152.png
+    ├── icon-192x192.png
+    ├── icon-384x384.png
+    └── icon-512x512.png
+
+On Wed, Jun 24, 2026 at 1:02 PM LEONARD GANDARA JR <anthonyronaldgandara@gmail.com> wrote:
+
+
+On Wed, Jun 24, 2026 at 12:23 PM Leonard Lee Gandara Jr <leonardleegandarajr@gmail.com> wrote:
+
+
+On Wed, Jun 24, 2026 at 12:19 PM LEONARD GANDARA JR <anthonyronaldgandara@gmail.com> wrote:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E‑Bike & E‑Scooter Repair Manual</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+nav {
+    background: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    padding: 10px;
+    display: inline-block;
+    text-decoration: none;
+}
+nav a:hover {
+    background: #555;
+}
+section {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+h2 {
+    color: #222;
+}
+.codebox {
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>E‑Bike & E‑Scooter Repair Manual</h1>
+    <p>Diagnostics • Electrical Repair • Customization • Hub Motor Rebuilds</p>
+</header>
+
+<nav>
+    <a href="#safety">Safety</a>
+    <a href="#anatomy">System Anatomy</a>
+    <a href="#multimeter">Multimeter Testing</a>
+    <a href="#diagnostics">Diagnostics</a>
+    <a href="#hubmotor">Hub Motor Repair</a>
+    <a href="#aftermarket">Aftermarket Compatibility</a>
+</nav>
+
+<section id="safety">
+<h2>Safety Procedures</h2>
+<p>Always disconnect the battery before working on any electrical component. Lithium cells can enter thermal runaway if punctured or shorted.</p>
+<ul>
+<li>Wear insulated gloves</li>
+<li>Use eye protection</li>
+<li>Never work on a swollen battery</li>
+<li>Check for water damage before powering the system</li>
+</ul>
+</section>
+
+<section id="anatomy">
+<h2>E‑Bike & E‑Scooter Electrical Anatomy</h2>
+<p>All systems follow the same electrical flow:</p>
+<div class="codebox">
+Battery → BMS → Controller → Motor → Sensors → Display/Throttle
+</div>
+<p>Common components include:</p>
+<ul>
+<li>Battery Pack (36V/48V/52V)</li>
+<li>Brushless Hub Motor</li>
+<li>Controller (KT, Lishui, Sabvoton)</li>
+<li>Hall Sensors</li>
+<li>Throttle / PAS Sensor</li>
+<li>Brake Cutoff Switches</li>
+</ul>
+</section>
+
+<section id="multimeter">
+<h2>Multimeter Testing</h2>
+<p>Set your multimeter to DC voltage for battery and controller tests.</p>
+
+<h3>Hall Sensor Test</h3>
+<div class="codebox">
+Red → +5V  
+Black → Ground  
+Yellow/Green/Blue → Signal (should toggle 0–5V when wheel spins)
+</div>
+
+<h3>Throttle Test</h3>
+<div class="codebox">
+Red → +5V  
+Black → Ground  
+Green → Signal (0.8V idle → 4.2V full throttle)
+</div>
+</section>
+
+<section id="diagnostics">
+<h2>Fast Diagnostics</h2>
+<p>Use this quick reference to diagnose issues in minutes:</p>
+<ul>
+<li><b>No power:</b> Check battery output, BMS, main fuse</li>
+<li><b>Motor jerking:</b> Hall sensor failure or phase wire short</li>
+<li><b>No throttle response:</b> Broken signal wire or bad 5V line</li>
+<li><b>Controller overheating:</b> Shorted MOSFETs</li>
+</ul>
+</section>
+
+<section id="hubmotor">
+<h2>Hub Motor Internal Repair</h2>
+<p>Steps for full disassembly:</p>
+<ol>
+<li>Remove wheel and axle nuts</li>
+<li>Open side cover using rubber mallet</li>
+<li>Inspect stator windings for burn marks</li>
+<li>Test hall sensors individually</li>
+<li>Replace bearings if grinding</li>
+<li>Reassemble with waterproof sealant</li>
+</ol>
+</section>
+
+<section id="aftermarket">
+<h2>Aftermarket Compatibility</h2>
+<p>General rules:</p>
+<ul>
+<li>36V systems work with 36V controllers</li>
+<li>48V systems work with 48V/52V controllers</li>
+<li>Hall sensor motors work with sensored controllers</li>
+<li>Sensorless controllers work with any BLDC motor</li>
+</ul>
+</section>
+
+</body>
+</html>
